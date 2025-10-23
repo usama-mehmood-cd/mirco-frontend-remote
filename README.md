@@ -31,5 +31,5 @@ Clone the repository and install dependencies:
 ```bash
 git clone https://github.com/your-username/micro-frontend-remote-app.git
 cd micro-frontend-remote-app
-npm install
+yarn install
 ```
