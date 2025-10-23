@@ -7,11 +7,11 @@ This project exposes components or modules that can be dynamically consumed by a
 
 ## 🚀 Features
 
-- ⚡ **Vite-powered**: Lightning-fast dev server and build performance  
-- 🔗 **Module Federation**: Seamless sharing of components between apps  
-- 🧱 **Remote Application**: Designed to be consumed by a host app  
-- 🧩 **Composable Architecture**: Build isolated and reusable UI modules  
-- 🛠️ **Independent Deployment**: Deploy and version remotes independently  
+- ⚡ **Vite-powered**: Lightning-fast dev server and build performance
+- 🔗 **Module Federation**: Seamless sharing of components between apps
+- 🧱 **Remote Application**: Designed to be consumed by a host app
+- 🧩 **Composable Architecture**: Build isolated and reusable UI modules
+- 🛠️ **Independent Deployment**: Deploy and version remotes independently
 
 ---
 
@@ -20,7 +20,7 @@ This project exposes components or modules that can be dynamically consumed by a
 - **React 18+**
 - **Vite**
 - **@originjs/vite-plugin-federation**
-- **TypeScript** *(optional)*
+- **TypeScript** _(optional)_
 
 ---
 
@@ -32,3 +32,4 @@ Clone the repository and install dependencies:
 git clone https://github.com/your-username/micro-frontend-remote-app.git
 cd micro-frontend-remote-app
 npm install
+```
